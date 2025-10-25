@@ -1,0 +1,22 @@
+# Virtual environment folders
+venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.swp
+
+# macOS and Windows junk
+.DS_Store
+Thumbs.db
+
+# Model or large files (optional)
+*.bin
+*.pt
